@@ -189,7 +189,7 @@ python main.py
 
 ## 👨‍💻 Автор
 
-**ZEROCODING** — Модуль 2: Task Manager Bot
+Elena
 
 ---
 
